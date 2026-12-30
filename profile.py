@@ -11,3 +11,10 @@ print(engagement_rate)
 print(type(engagement_rate))
 print(is_private)
 print(type(is_private))
+
+bio = "We cut your AI bill"
+is_private = True
+
+is_private = False
+print(is_private)
+del bio
